@@ -4,8 +4,7 @@
 This repository demonstrates a comprehensive NLP workflow for purchase intent classification using real-world tweet data. It covers data analysis, cleaning, model development, and evaluation with both traditional and modern deep learning approaches.
 
 ## Repository Structure
-- **Solution_20200878_2017824.ipynb**: Main notebook with all tasks and solutions.
-- **Task_1&2.ipynb**, **Task_3.ipynb**, **Task_4.ipynb**, **Task1.ipynb**: Supplementary notebooks for individual tasks.
+- **Solution_20200878_2017824.ipynb**: Main notebook containing all tasks and solutions.
 - **Purchase_Intent_Dataset/**: Contains the dataset (`Purchase_Intent.csv`) and documentation.
 - **Written_Reflection.doc/pdf**: Reflections on the NLP process and methodologies.
 
@@ -49,3 +48,9 @@ This repository demonstrates a comprehensive NLP workflow for purchase intent cl
    ```
 2. Open the main notebook (`Solution_20200878_2017824.ipynb`) to review the full workflow and results.
 3. Use the dataset in `Purchase_Intent_Dataset` for your own experiments.
+
+## Author
+**Nevidu Jayatilleke**
+
+## License
+Open source for research and educational purposes.
